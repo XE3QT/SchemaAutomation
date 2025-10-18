@@ -1,0 +1,7 @@
+00:00 — Show Google Sheet tab headers (Audit Results, Generated Schemas, Before/After).
+00:20 — Run crawler (show audit.json quickly).
+00:50 — Run ai-runner (show generated-schemas.json — model output).
+01:30 — Show backups/ and before-after.log.
+01:50 — Run wp-push on staging (show WP post before/after view-source).
+02:30 — Open Google Rich Results Test for updated page.
+03:30 — Wrap-up: next steps (manual review of placeholders, schedule runs).

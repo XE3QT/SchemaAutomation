@@ -1,0 +1,98 @@
+[
+  {
+    "url": "https://www.bbc.com/",
+    "status": "ok",
+    "meta": {
+      "title": "BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
+      "description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more.",
+      "canonical": "https://www.bbc.com",
+      "h1": "A Gazan journalist’s diary"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more.",
+        "url": "https://www.bbc.com",
+        "mainEntityOfPage": "https://www.bbc.com",
+        "publisher": {
+          "@type": "NewsMediaOrganization",
+          "name": "BBC News",
+          "logo": "https://m.files.bbci.co.uk/modules/bbc-morph-news-waf-page-meta/5.3.0/bbc_news_logo.png",
+          "publishingPrinciples": "https://www.bbc.co.uk/news/help-41670342",
+          "sameAs": [
+            "https://www.facebook.com/BBCGlobalFB/",
+            "https://twitter.com/bbc",
+            "https://www.instagram.com/bbcglobal/",
+            "https://www.youtube.com/@BBC_Global"
+          ]
+        },
+        "name": "BBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio"
+      }
+    ]
+  },
+  {
+    "url": "https://www.bbc.com/news",
+    "status": "ok",
+    "meta": {
+      "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
+      "description": "Visit BBC News for the latest news, breaking news, video, audio and analysis. BBC News provides trusted World, U.S. and U.K. news as well as local and regional perspectives. Also entertainment, climate, business, science, technology and health news.",
+      "canonical": "https://www.bbc.com/news",
+      "h1": "NewsNews"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "description": "Visit BBC News for the latest news, breaking news, video, audio and analysis. BBC News provides trusted World, U.S. and U.K. news as well as local and regional perspectives. Also entertainment, climate, business, science, technology and health news.",
+        "url": "https://www.bbc.com/news",
+        "mainEntityOfPage": "https://www.bbc.com/news",
+        "publisher": {
+          "@type": "NewsMediaOrganization",
+          "name": "BBC News",
+          "logo": "https://m.files.bbci.co.uk/modules/bbc-morph-news-waf-page-meta/5.3.0/bbc_news_logo.png",
+          "publishingPrinciples": "https://www.bbc.co.uk/news/help-41670342",
+          "sameAs": [
+            "https://www.facebook.com/BBCGlobalFB/",
+            "https://twitter.com/bbc",
+            "https://www.instagram.com/bbcglobal/",
+            "https://www.youtube.com/@BBC_Global"
+          ]
+        },
+        "name": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world"
+      }
+    ]
+  },
+  {
+    "url": "https://www.bbc.com/sport",
+    "status": "ok",
+    "meta": {
+      "title": "BBC Sport - Scores, Fixtures, News - Live Sport",
+      "description": "Sports news and live sports coverage including scores, results, video, audio and analysis on Football, F1, Cricket, Rugby Union and all other UK sports.",
+      "canonical": "https://www.bbc.com/sport",
+      "h1": "BBC Sport"
+    },
+    "jsonld": [
+      {
+        "@context": "http://schema.org",
+        "@type": "CollectionPage",
+        "name": "BBC Sport - Scores, Fixtures, News - Live Sport",
+        "headline": "BBC Sport - Scores, Fixtures, News - Live Sport",
+        "url": "https://www.bbc.com/sport",
+        "publisher": {
+          "@type": "NewsMediaOrganization",
+          "name": "BBC Sport",
+          "publishingPrinciples": "https://www.bbc.co.uk/news/help-41670342",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/sport/images/metadata/poster-1024x576.png"
+          }
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": []
+        }
+      }
+    ]
+  }
+]
